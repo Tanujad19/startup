@@ -80,9 +80,14 @@ a {
   text-align: left;
 }
 .intro-img img {
-  max-width: 350px;
-  border-radius: 18px;
+  width: 697px;
+  height: 482px;
+  top: 173px;
+  left: 981px;
+  transform: scaleX(-1);
+  opacity: 1;
 }
+
 .btn {
   background: #f5a623;
   color: #000;
